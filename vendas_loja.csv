@@ -1,0 +1,51 @@
+id_venda,data_venda,produto,categoria,preco_unitario,quantidade,cidade,metodo_pagamento
+1,2024-12-14,Smartwatch,Eletrônicos,399.9,4,Curitiba,Dinheiro
+2,2024-05-01,Fone Bluetooth,Eletrônicos,199.9,3,Curitiba,Boleto
+3,2024-04-09,Livro,Livros,39.9,1,Curitiba,Pix
+4,2024-12-09,Fone Bluetooth,Eletrônicos,199.9,2,Belo Horizonte,Pix
+5,2024-07-10,Mouse,Eletrônicos,89.9,2,Belo Horizonte,Cartão
+6,2024-11-09,Camiseta,Vestuário,59.9,4,Salvador,Dinheiro
+7,2024-02-28,Caneca,Utilidades,29.9,1,Rio de Janeiro,Dinheiro
+8,2024-02-24,Tênis,Calçados,299.9,4,Belo Horizonte,Dinheiro
+9,2024-11-02,Caneca,Utilidades,29.9,3,Salvador,Cartão
+10,2024-03-29,Smartwatch,Eletrônicos,399.9,2,Belo Horizonte,Pix
+11,2024-09-21,Calça Jeans,Vestuário,129.9,2,Rio de Janeiro,Cartão
+12,2024-04-01,Calça Jeans,Vestuário,129.9,4,Belo Horizonte,Boleto
+13,2024-02-04,Livro,Livros,39.9,3,São Paulo,Dinheiro
+14,2024-01-02,Calça Jeans,Vestuário,129.9,4,Rio de Janeiro,Dinheiro
+15,2024-07-09,Mouse,Eletrônicos,89.9,1,Rio de Janeiro,Pix
+16,2024-09-26,Calça Jeans,Vestuário,129.9,2,Belo Horizonte,Cartão
+17,2024-07-26,Livro,Livros,39.9,1,Salvador,Pix
+18,2024-08-04,Fone Bluetooth,Eletrônicos,199.9,4,Belo Horizonte,Dinheiro
+19,2024-01-15,Caneca,Utilidades,29.9,1,Salvador,Cartão
+20,2024-01-09,Caneca,Utilidades,29.9,3,São Paulo,Dinheiro
+21,2024-03-03,Livro,Livros,39.9,4,Curitiba,Boleto
+22,2024-06-11,Camiseta,Vestuário,59.9,4,Curitiba,Cartão
+23,2024-08-18,Fone Bluetooth,Eletrônicos,199.9,2,Rio de Janeiro,Cartão
+24,2024-11-23,Smartwatch,Eletrônicos,399.9,1,Belo Horizonte,Pix
+25,2024-03-02,Camiseta,Vestuário,59.9,4,Salvador,Boleto
+26,2024-02-04,Livro,Livros,39.9,2,São Paulo,Boleto
+27,2024-05-10,Fone Bluetooth,Eletrônicos,199.9,3,São Paulo,Cartão
+28,2024-09-11,Mochila,Acessórios,179.9,3,Curitiba,Cartão
+29,2024-06-27,Mochila,Acessórios,179.9,2,São Paulo,Dinheiro
+30,2024-08-18,Sandália,Calçados,149.9,2,Salvador,Boleto
+31,2024-06-08,Sandália,Calçados,149.9,1,Curitiba,Boleto
+32,2024-03-06,Mouse,Eletrônicos,89.9,4,Rio de Janeiro,Cartão
+33,2024-05-13,Caneca,Utilidades,29.9,1,Belo Horizonte,Dinheiro
+34,2024-11-26,Sandália,Calçados,149.9,2,Rio de Janeiro,Boleto
+35,2024-07-08,Caneca,Utilidades,29.9,3,São Paulo,Cartão
+36,2024-04-30,Caneca,Utilidades,29.9,3,Belo Horizonte,Cartão
+37,2024-12-24,Caneca,Utilidades,29.9,3,Curitiba,Cartão
+38,2024-11-02,Fone Bluetooth,Eletrônicos,199.9,1,Rio de Janeiro,Dinheiro
+39,2024-11-10,Livro,Livros,39.9,3,São Paulo,Dinheiro
+40,2024-02-21,Camiseta,Vestuário,59.9,2,Belo Horizonte,Pix
+41,2024-04-22,Smartwatch,Eletrônicos,399.9,2,Salvador,Cartão
+42,2024-07-05,Livro,Livros,39.9,1,São Paulo,Pix
+43,2024-02-23,Calça Jeans,Vestuário,129.9,4,Salvador,Dinheiro
+44,2024-05-05,Camiseta,Vestuário,59.9,1,Rio de Janeiro,Cartão
+45,2024-07-16,Mochila,Acessórios,179.9,4,Belo Horizonte,Boleto
+46,2024-09-11,Livro,Livros,39.9,3,Salvador,Dinheiro
+47,2024-08-27,Calça Jeans,Vestuário,129.9,2,São Paulo,Cartão
+48,2024-12-14,Mouse,Eletrônicos,89.9,4,Curitiba,Dinheiro
+49,2024-12-11,Sandália,Calçados,149.9,3,Curitiba,Boleto
+50,2024-12-17,Tênis,Calçados,299.9,4,Belo Horizonte,Cartão
