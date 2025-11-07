@@ -26,6 +26,7 @@ Simular uma rotina real de análise de dados, aplicando as etapas:
 ## 📂 Estrutura do projeto
 
 analise-vendas-pandas/
+
 ├── vendas_loja.csv # dataset original (fictício)
 
 ├── analise_vendas.ipynb # notebook com o código e explicações
